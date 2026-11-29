@@ -67,7 +67,7 @@ We will add modules only when their responsibilities are introduced. The goal is
 ## Roadmap
 
 - [x] Foundation: prompt and bounded input
-- [ ] Lexer and token model
+- [x] Lexer and token model
 - [ ] Parser and command representation
 - [ ] Builtins (`cd`, `pwd`, `exit`, environment operations)
 - [ ] External process execution (`fork`/`exec`/`waitpid`)
